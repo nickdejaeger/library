@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text layout</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+        :root {
+            --heading-margin: 1rem;
+
+            --tl-color-mark: #c2d00054;
+        }
+
+        body {
+            margin: 0;
+            padding: 3rem;
+        }
+
+        article {
+            background-color: #ffffea;
+        }
+
+        .text-layout {
+            font-variation-settings: "GRAD" 0;
+            -moz-osx-font-smoothing: grayscale;
+            -webkit-font-smoothing: antialiased;
+            text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+
+            max-width: 65ch;
+        }
+
+        .text-layout > *:first-child {
+            margin-top: 0 !important;
+        }
+        .text-layout > *:last-child {
+            margin-bottom: 0 !important;
+        }
+
+        .text-layout h1, .text-layout h2, .text-layout h3, .text-layout h4, .text-layout h5, .text-layout h6 {
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: -.015em;
+        }
+        .text-layout h1 {
+            font-size: 3.25rem;
+            margin: 1.5rem 0 1rem;
+        }
+        .text-layout h2 {
+            font-size: 2.75rem;
+            margin: 1.5rem 0 1rem;
+        }
+        .text-layout h3 {
+            font-size: 2.25rem;
+            margin: 1.5rem 0 1rem;
+        }
+        .text-layout h4 {
+            font-size: 1.75rem;
+            margin: 1.5rem 0 1rem;
+        }
+        .text-layout h5 {
+            font-size: 1rem;
+            margin: 1.5rem 0 1rem;
+        }
+        .text-layout h6 {
+            font-size: .813rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .35em;
+            margin: 1.5rem 0 .5rem;
+        }
+        .text-layout h6 + p {
+            margin-top: .5rem;
+        }
+        .text-layout ul,
+        .text-layout ol {
+            margin: 1.25rem 0;
+            padding-left: 2.5rem;
+        }
+        .text-layout p,
+        .text-layout li {
+            font-size: 1.125rem;
+            line-height: 1.52;
+        }
+        .text-layout p {
+            margin: 1.15rem 0;
+        }
+        .text-layout mark {
+            background-color: var(--tl-color-mark);
+        }
+        .text-layout kbd {
+            font-size: 75%;
+            background-color: #c3c3c35c;
+            border: 1px solid #0000003b;
+            border-radius: .25rem;
+            padding: .25rem .5rem;
+        }
+        .text-layout code {
+            font-size: 75%;
+            background-color: #000000db;
+            border-radius: .15rem;
+            padding: .25rem .35rem;
+            color: #ffff00;
+        }
+        .text-layout table {
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        .text-layout th,
+        .text-layout td {
+            border-bottom: 1px solid #ddd;
+            padding: 0.5rem 0.75rem;
+            text-align: left;
+        }
+        .text-layout thead th {
+            font-size: 90%;
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+
+        <article class="text-layout">
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo animi ullam repellat molestias vitae repudiandae totam ducimus fugit? Voluptas neque quo ipsa fuga exercitationem aspernatur non repellendus ad, dolores laborum.</p>
+
+            <h1>Main Article Title</h1>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus corporis id unde laboriosam, est qui exercitationem. Ad tempora veniam expedita cupiditate aut. Impedit autem sapiente repudiandae porro! Ipsum, deserunt nisi.</p>
+
+            <p><small>Published on <time datetime="2026-01-15">January 15, 2026</time></small></p>
+
+            <ul>
+                <li>Introduction</li>
+                <li>Content</li>
+                <li>Conclusion</li>
+            </ul>
+
+            <p>Explicabo animi ullam repellat molestias vitae repudiandae totam ducimus fugit? Voluptas neque quo ipsa fuga exercitationem aspernatur non repellendus ad, dolores laborum.Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            
+            <h2>Introduction</h2>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo animi ullam repellat molestias vitae repudiandae totam ducimus fugit? Voluptas neque quo ipsa fuga exercitationem aspernatur non repellendus ad, dolores laborum.</p>
+
+            <p>Sit <em>amet consectetur</em> adipisicing elit. <strong>Explicabo animi</strong> ullam repellat molestias vitae repudiandae totam ducimus fugit? Voluptas neque quo ipsa fuga exercitationem aspernatur non <mark>repellendus ad, dolores consectetur</mark> adipisicing elit. Tempora vitae, veniam inventore non debitis <abbr title="HyperText Markup Language">HTML</abbr>,pariatur cupiditate in numquam dolorum quasi nihil ab. Amet sed maiores quis ratione dolore, blanditiis quas.</p>
+
+            <p>Lorem ipsum, dolor <u>sit amet consectetur</u> adipisicing elit. Minus <i>asperiores at nesciunt</i> eum accusamus! Quis fuga consequatur <b>harum perferendis</b> alias assumenda cumque vitae eligendi, nobis facilis <cite>De Finibus Bonorum et Malorum</cite> repellat beatae eaque.</p>
+
+            <p>Adipisicing elit. <ins>Tempore sit, cumque</ins> culpa fugit ea, dolor veniam  elit. <del>Minus quo magni</del> aspernatur laudantium magnam officia, ipsam, et quam deleniti neque quod amet mollitia maiores labore <s>praesentium quia aliquam</s> eum nihil!</p>
+
+            <p>Lorem, ipsum dolor sit amet <sub>consec tetur</sub> adipisicing elit. Ullam quas ex voluptatibus voluptas distinctio <sup>rem quae</sup> odit nobis expedita pariatur error, nam, quis <kbd>Ctrl + C</kbd> sapiente aperiam labore dolorem, optio eum. <code>console.log("Hello");</code> Dolorum? Lorem ipsum dolor sit amet, <var>x</var> consectetur adipisicing elit. Provident sunt <samp>sample output</samp> odit tempore et eveniet, alias reprehenderit, molestias cum nihil cupiditate ut amet? Excepturi in <q cite="https://example.com">this is an inline quote</q> accusamus odit corrupti doloremque porro vel. <dfn>Lorem Ipsum</dfn> is placeholder text used in publishing.</p>
+
+            <h3>Text Formatting</h3>
+
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt nam fugit aliquam atque blanditiis aut consequuntur sed, facilis praesentium, harum maxime, ipsum rerum eius magnam vel reiciendis mollitia soluta esse.</p>
+
+            <blockquote cite="https://example.com">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
+            </blockquote>
+
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Exercitationem deserunt repellat sapiente, eius quaerat consequuntur minima ducimus quam ipsam molestiae ipsa, ex perspiciatis sed eveniet tempora deleniti consequatur dolorem sint!</p>
+
+            <ul>
+                <li>Lorem ipsum</li>
+                <li>Dolor sit amet</li>
+                <li>Consectetur adipiscing</li>
+            </ul>
+
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum assumenda totam ullam dolorem veniam beatae illo modi. Perspiciatis, beatae. Ea esse pariatur cumque quos saepe praesentium eum assumenda deserunt soluta.</p>
+
+            <ol>
+                <li>First item</li>
+                <li>Second item</li>
+                <li>Third item</li>
+            </ol>
+
+            <p>Voluptatum assumenda totam ullam dolorem veniam beatae illo modi. Perspiciatis, beatae. Ea esse pariatur cumque quos saepe praesentium eum assumenda deserunt soluta. Description list:</p>
+
+            <dl>
+                <dt>Lorem</dt>
+                <dd>Meaning pain</dd>
+                <dt>Ipsum</dt>
+                <dd>Placeholder text</dd>
+            </dl>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus corporis id unde laboriosam, est qui exercitationem. Ad tempora veniam expedita cupiditate aut. Impedit autem sapiente repudiandae porro! Ipsum, deserunt nisi.</p>
+            
+            <h3>Preformatted & Text Direction</h3>
+
+            <h4>Preformatted & Text Direction</h4>
+
+            <h5>Preformatted & Text Direction</h5>
+
+            <h6>Preformatted & Text Direction</h6>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus corporis id unde laboriosam, est qui exercitationem. Ad tempora veniam expedita cupiditate aut. Impedit autem sapiente repudiandae porro! Ipsum, deserunt nisi.</p>
+
+            <p>
+                <bdi>العربية</bdi> text isolated from direction.
+            </p>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus corporis id unde laboriosam, est qui exercitationem. Ad tempora veniam expedita cupiditate aut. Impedit autem sapiente repudiandae porro! Ipsum, deserunt nisi.</p>
+
+            <p dir="rtl">Right-to-left text example.</p>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus corporis id unde laboriosam, est qui exercitationem. Ad tempora veniam expedita cupiditate aut. Impedit autem sapiente repudiandae porro! Ipsum, deserunt nisi.</p>
+
+            <h4>Figures & Captions</h4>
+
+            <figure>
+                <figcaption>Figure caption describing the text content.</figcaption>
+            </figure>
+
+            <h3>Tables (Textual Data)</h3>
+
+            <table>
+                <caption>Sample Data Table</caption>
+                <thead>
+                    <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <th scope="row">Lorem</th>
+                    <td>Lorem ipsum dolor sit amet</td>
+                    </tr>
+                    <tr>
+                    <th scope="row">Ipsum</th>
+                    <td>Consectetur adipiscing elit</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <h4>Related</h4>
+            
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus corporis id unde laboriosam, est qui exercitationem. Ad tempora veniam expedita cupiditate aut. Impedit autem sapiente repudiandae porro! Ipsum, deserunt nisi.</p>
+
+            <p><small>&copy; 2026 Example Publication</small></p>
+
+        </article>
+
+    </section>
+
+</body>
+</html>
